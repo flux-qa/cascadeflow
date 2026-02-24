@@ -85,7 +85,7 @@
     }
   },
   "devDependencies": {
-    "ai": "^4.0.0",
+    "ai": "^5.0.52",
     "@anthropic-ai/sdk": "^0.30.0",
     "@huggingface/inference": "^2.8.0",
     "@types/express": "^5.0.5",
